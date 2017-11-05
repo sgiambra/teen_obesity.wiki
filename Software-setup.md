@@ -16,4 +16,5 @@
 15. Click "OK" again in the "System Properties" window.
 16. If you haven't already, install [GitHub Desktop](https://desktop.github.com/).
 17. Clone this repository using GitHub Desktop ([instructions](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/))
-18. Like in (2), open the Anaconda prompt. Here, use `cd` commands to navigate to your clone of the repo. Now, you can use `cd` commands to go into any directory and run code with the command `python make.py` 
+18. Modify "input_params.txt" at "lib/python/obesity" with the position of Google Drive in your local computer
+19. Like in (2), open the Anaconda prompt. Here, use `cd` commands to navigate to your clone of the repo. Now, you can use `cd` commands to go into any directory and run code with the command `python make.py` 
